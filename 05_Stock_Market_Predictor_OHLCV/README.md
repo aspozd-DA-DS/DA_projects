@@ -191,8 +191,10 @@
 
 ```text
 ├── `Dataset_Stock_Market_Predictor_OHLCV/`  — исходный датасет 
-├── `Stock_Market_Predictor_OHLCV.ipynb`     — основной ноутбук с полным анализом  
-├── `Stock_Market_Predictor_OHLCV.pdf`       — экспорт в PDF  
+├── `Stock_Market_Predictor_OHLCV.ipynb`     — основной ноутбук с полным анализом на русском языке  
+├── `Stock_Market_Predictor_OHLCV.pdf`       — экспорт в PDF
+├── `Stock_Market_Predictor_OHLCV_en.ipynb`  — основной ноутбук с полным анализом на английском языке  
+├── `Stock_Market_Predictor_OHLCV_en.pdf`    — экспорт в PDF    
 ├── `requirements.txt`                       — зависимости проекта
 └── `README.md`                              — эта документация
 ```
@@ -406,11 +408,13 @@ The project uses a synthetic OHLCV (Open, High, Low, Close, Volume) dataset enri
 `05_Stock_Market_Predictor_OHLCV/`
 
 ```text
-├── `Dataset_Stock_Market_Predictor_OHLCV/`  — source dataset  
-├── `Stock_Market_Predictor_OHLCV.ipynb`     — main notebook with full analysis  
-├── `Stock_Market_Predictor_OHLCV.pdf`       — PDF export  
+├── `Dataset_Stock_Market_Predictor_OHLCV/`  — original CSV file  
+├── `Stock_Market_Predictor_OHLCV.ipynb`     — main notebook with a complete analysis in Russian  
+├── `Stock_Market_Predictor_OHLCV.pdf`       — PDF export of the Russian notebook
+├── `Stock_Market_Predictor_OHLCV_en.ipynb`  — main notebook with a complete analysis in English  
+├── `Stock_Market_Predictor_OHLCV_en.pdf`    — PDF export of the English notebook   
 ├── `requirements.txt`                       — project dependencies
-└── `README.md`                              — this documentation
+└── `README.md`                              — project documentation
 ```
 
 ---

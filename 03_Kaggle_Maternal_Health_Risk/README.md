@@ -90,8 +90,10 @@
 
 ```text
 ├── `Dataset_Kaggle_maternal_health/`          — исходный CSV-файл 
-├── `Maternal_Health_Risk.ipynb`               — основной ноутбук с полным анализом  
-├── `Maternal_Health_Risk.pdf`                 — экспорт в PDF  
+├── `Maternal_Health_Risk.ipynb`               — основной ноутбук с полным анализом на русском языке  
+├── `Maternal_Health_Risk.pdf`                 — экспорт в PDF
+├── `Maternal_Health_Risk_en.ipynb`            — основной ноутбук с полным анализом на английском языке  
+├── `Maternal_Health_Risk_en.pdf`              — экспорт в PDF   
 ├── `catboost_info/`                           — логи обучения CatBoost  
 ├── `requirements.txt`                         — зависимости проекта
 └── `README.md`                                — эта документация
@@ -205,12 +207,14 @@ The project uses the **Maternal Health Risk Data** dataset from Kaggle:
 `03_Kaggle_Maternal_Health_Risk/`
 
 ```text
-├── `Dataset_Kaggle_maternal_health/`          — source CSV file  
-├── `Maternal_Health_Risk.ipynb`               — main notebook with full analysis  
-├── `Maternal_Health_Risk.pdf`                 — PDF export  
+├── `Dataset_Kaggle_maternal_health/`          — original CSV file  
+├── `Maternal_Health_Risk.ipynb`               — main notebook with a complete analysis in Russian  
+├── `Maternal_Health_Risk.pdf`                 — PDF export of the Russian notebook 
+├── `Maternal_Health_Risk_en.ipynb`            — main notebook with a complete analysis in English  
+├── `Maternal_Health_Risk_en.pdf`              — PDF export of the English notebook  
 ├── `catboost_info/`                           — CatBoost training logs  
 ├── `requirements.txt`                         — project dependencies
-└── `README.md`                                — this documentation
+└── `README.md`                                — project documentation
 ```
 
 ---
