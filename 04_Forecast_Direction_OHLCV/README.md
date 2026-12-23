@@ -183,11 +183,15 @@
 `04_Forecast_Direction_OHLCV/`
 
 ```text
+│
 ├── `Dataset_Forecast_Direction_OHLCV/`     — исходный CSV-файл 
+│
 ├── `Forecast_Direction_OHLCV.ipynb`        — основной ноутбук с полным анализом на русском языке   
 ├── `Forecast_Direction_OHLCV.pdf`          — экспорт в PDF
+│
 ├── `Forecast_Direction_OHLCV_en.ipynb`     — основной ноутбук с полным анализом на английском языке  
 ├── `Forecast_Direction_OHLCV_en.pdf`       — экспорт в PDF   
+│
 ├── `requirements.txt`                      — зависимости проекта
 └── `README.md`                             — эта документация
 ```
@@ -393,11 +397,15 @@ The model implements a simple but interpretable trading strategy:
 `04_Forecast_Direction_OHLCV/`
 
 ```text
+│
 ├── `Dataset_Forecast_Direction_OHLCV/`     — original CSV file  
+│
 ├── `Forecast_Direction_OHLCV.ipynb`        — main notebook with a complete analysis in Russian  
 ├── `Forecast_Direction_OHLCV.pdf`          — PDF export of the Russian notebook
+│
 ├── `Forecast_Direction_OHLCV_en.ipynb`     — main notebook with a complete analysis in English  
 ├── `Forecast_Direction_OHLCV_en.pdf`       — PDF export of the English notebook    
+│
 ├── `requirements.txt`                      — project dependencies
 └── `README.md`                             — project documentation
 ```

@@ -84,11 +84,15 @@
 `02_Kaggle_HR_Burnout_Lab/`
 
 ```text
+│
 ├── `Dataset_Kaggle_employee_burnout/`    — исходный CSV-файл 
+│
 ├── `HR_Burnout_Lab.ipynb`                — основной ноутбук с полным анализом на русском языке  
 ├── `HR_Burnout_Lab.pdf`                  — экспорт в PDF 
+│
 ├── `HR_Burnout_Lab_en.ipynb`             — основной ноутбук с полным анализом на английском языке   
 ├── `HR_Burnout_Lab_en.pdf`               — экспорт в PDF 
+│
 ├── `requirements.txt`                    — зависимости проекта 
 └── `README.md`                           — эта документация
 ```
@@ -197,11 +201,15 @@ The project uses the synthetic **Synthetic HR Burnout Dataset** from Kaggle:
 `02_Kaggle_HR_Burnout_Lab/`
 
 ```text
+│
 ├── `Dataset_Kaggle_employee_burnout/`    — original CSV file
+│
 ├── `HR_Burnout_Lab.ipynb`                — main notebook with a complete analysis in Russian  
 ├── `HR_Burnout_Lab.pdf`                  — PDF export of the Russian notebook 
+│
 ├── `HR_Burnout_Lab_en.ipynb`             — main notebook with a complete analysis in English  
 ├── `HR_Burnout_Lab_en.pdf`               — PDF export of the English notebook 
+│
 ├── `requirements.txt`                    — project dependencies 
 └── `README.md`                           — project documentation
 ```

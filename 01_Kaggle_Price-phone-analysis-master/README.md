@@ -70,11 +70,15 @@
 `01_Kaggle_Price-phone-analysis-master/`
 
 ```text
+│
 ├── `Dataset_Kaggle_Price-phone-analysis-master/`    — исходный CSV-файл 
+│
 ├── `Price-phone-analysis-master.ipynb`              — основной ноутбук с полным анализом на русском языке  
 ├── `Price_phone_analysis_master.pdf`                — экспорт в PDF
+│
 ├── `Price-phone-analysis-master_en.ipynb`           — основной ноутбук с полным анализом на английском языке  
 ├── `Price_phone_analysis_master_en.pdf`             — экспорт в PDF   
+│
 ├── `requirements.txt`                               — зависимости проекта
 └── `README.md`                                      — эта документация
 ```
@@ -169,11 +173,15 @@ Total: 930 models / 15 features
 `01_Kaggle_Price-phone-analysis-master/`
 
 ```text
+│
 ├── `Dataset_Kaggle_Price-phone-analysis-master/`    — original CSV file
+│
 ├── `Price-phone-analysis-master.ipynb`              — main notebook with a complete analysis in Russian  
 ├── `Price_phone_analysis_master.pdf`                — PDF export of the Russian notebook
+│
 ├── `Price-phone-analysis-master_en.ipynb`           — main notebook with a complete analysis in English  
 ├── `Price_phone_analysis_master_en.pdf`             — PDF export of the English notebook   
+│
 ├── `requirements.txt`                               — project dependencies
 └── `README.md`                                      — project documentation
 ```
